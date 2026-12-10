@@ -1,0 +1,155 @@
+/* Переменные с вашей палитрой */
+:root {
+    --blue: #c4dae8;
+    --butter: #feefb8;
+    --chocopie: #432f2e;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    color: var(--chocopie);
+    line-height: 1.6;
+    background-color: #fff;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Хедер */
+.site-header {
+    background-color: var(--chocopie);
+    color: var(--butter);
+    padding: 20px 0;
+}
+.site-header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+.site-header nav a {
+    color: var(--butter);
+    text-decoration: none;
+    margin-left: 30px;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: opacity 0.3s;
+}
+.site-header nav a:hover {
+    opacity: 0.7;
+}
+
+/* Главный экран (Blue) */
+.hero {
+    background-color: var(--blue);
+    padding: 120px 0;
+    text-align: center;
+}
+.hero-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 64px;
+    line-height: 1.1;
+    margin-bottom: 20px;
+    color: var(--chocopie);
+}
+.hero-subtitle {
+    font-size: 18px;
+    margin-bottom: 40px;
+    color: var(--chocopie);
+    font-weight: 300;
+}
+.btn {
+    display: inline-block;
+    background-color: var(--chocopie);
+    color: var(--butter);
+    padding: 15px 40px;
+    text-decoration: none;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    border-radius: 30px;
+    transition: background 0.3s, transform 0.3s;
+}
+.btn:hover {
+    background-color: #2d1f1e;
+    transform: scale(1.05);
+}
+
+/* Секция услуг (Butter) */
+.services {
+    background-color: var(--butter);
+    padding: 100px 0;
+}
+.section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 42px;
+    text-align: center;
+    margin-bottom: 60px;
+}
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+.service-card {
+    background-color: var(--blue);
+    padding: 40px 30px;
+    border-radius: 10px;
+    text-align: center;
+    transition: transform 0.3s;
+}
+.service-card:hover {
+    transform: translateY(-5px);
+}
+.service-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+.service-card p {
+    font-size: 14px;
+    color: #555;
+}
+
+/* Подвал (Chocopie) */
+.site-footer {
+    background-color: var(--chocopie);
+    color: var(--butter);
+    padding: 60px 0 20px;
+}
+.site-footer .container {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 40px;
+}
+.footer-info p {
+    margin-top: 10px;
+    font-size: 14px;
+    opacity: 0.8;
+}
+.footer-contacts p {
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+.footer-bottom {
+    text-align: center;
+    padding-top: 20px;
+    border-top: 1px solid rgba(254, 239, 184, 0.2);
+    font-size: 12px;
+    opacity: 0.6;
+}
